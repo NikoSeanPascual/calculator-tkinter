@@ -1,21 +1,38 @@
-# Terminal-Based To-Do List
+# Sleek Calc
 
-A simple Python terminal application to manage your daily tasks. This project allows you to **add, view, remove, and clear tasks** directly from the terminal.
+Sleek Calc is a minimalist desktop calculator built with **Python** and **Tkinter**.  
+It features a modern dark UI, responsive layout, and basic arithmetic operations.
 
 ## Features
 
-- Add a task to your to-do list
-- View all tasks in the list
-- Remove a specific task by number
-- Clear all tasks
-- Exit the program
+- Clean, dark-themed interface
+- Responsive button grid
+- Supports basic operations:
+  - Addition (+)
+  - Subtraction (−)
+  - Multiplication (×)
+  - Division (÷)
+- Clear (`C`) button
+- Error handling for invalid expressions
+- Right-aligned display for better readability
 
-## How to Use
+## Technologies Used
 
-1. Clone the repository or download `to-do-list.py`.
-2. Open a terminal and navigate to the folder containing `to-do-list.py`.
-3. Run the program:
+- Python 3
+- Tkinter (standard Python GUI library)
+
+## How It Works
+
+- User input is displayed in a Tkinter `Entry` widget.
+- Button presses append characters to the display.
+- Expressions are evaluated using Python’s `eval()` function.
+- Invalid expressions trigger an error state with a red background.
+
+## Installation & Usage
+
+1. Make sure Python 3 is installed.
+2. Clone or download this repository.
+3. Run the script:
 
 ```bash
-python to-do-list.py
-****
+python calculator.py
